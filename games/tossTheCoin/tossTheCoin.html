@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       <p>heads and tails</p>
+        <button onclick="flip('heads')">Heads</button>
+        <button onclick="flip('tails')">Tails</button>
+        
+        <p id="result">Pick a side to start!</p>
+        <p id="score">Wins: 0 | Losses: 0</p>
+
+        <a href="../game.html"> Go back</a>
+    
+
+ <script>
+      let wins = 0;
+    let losses = 0;
+
+    function flip(guess) {
+      const outcome = Math.random() < 0.5 ? "heads" : "tails";
+      
+      if (guess === outcome) {
+        wins++;
+        document.getElementById("result").textContent = `It's ${outcome}! You won!`;
+      } else {
+        losses++;
+        document.getElementById("result").textContent = `It's ${outcome}! You lost!`;
+      }
+
+      document.getElementById("score").textContent = `Wins: ${wins} | Losses: ${losses}`;
+    }
+ </script>       
+</body>
+</html>
