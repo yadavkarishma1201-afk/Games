@@ -36,6 +36,7 @@ body {
   background-size: 80px 80px;
   min-height: 100vh;
   padding: 24px;
+  justify-content:center;
 }
 
 .container {
@@ -106,13 +107,15 @@ body {
 
 /* 4-Game Grid */
 .games-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
+  
 }
 
 .game-card {
   position: relative;
+
   border-radius: 22px;
   overflow: hidden;
   aspect-ratio: 1 / 1;
